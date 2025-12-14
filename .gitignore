@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+myenv/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
