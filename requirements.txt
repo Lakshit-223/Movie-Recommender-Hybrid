@@ -4,3 +4,4 @@ scikit-learn
 scipy
 streamlit
 joblib
+python-dotenv
