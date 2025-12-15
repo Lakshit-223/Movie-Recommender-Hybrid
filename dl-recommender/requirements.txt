@@ -1,0 +1,13 @@
+# Core
+numpy
+pandas
+
+# Deep Learning
+torch
+
+# Web App
+streamlit
+
+# Utilities
+requests
+joblib
